@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gốm Sứ Handmade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Chào mừng bạn đến với cửa hàng DUONGGOMSU 🌿🌿 GỐM SỨ HANDMADE 🌿🌿</h1>
+
+    <!-- Đăng nhập / Đăng ký -->
+    <div class="auth-links">
+        <button id="loginBtn">Đăng nhập</button>
+        <button id="registerBtn">Đăng ký</button>
+    </div>
+
+    <div class="search-filter">
+        <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm...">
+
+        <select id="categoryFilter">
+            <option value="">Danh mục</option>
+            <option value="Bình hoa">Bình hoa</option>
+            <option value="Tách & Ly">Tách & Ly</option>
+            <option value="Chậu">Chậu</option>
+            <option value="Đĩa">Đĩa</option>
+            <option value="Tượng trang trí">Tượng trang trí</option>
+        </select>
+
+        <select id="sortFilter">
+            <option value="">Sắp xếp</option>
+            <option value="priceAsc">Giá ↑</option>
+            <option value="priceDesc">Giá ↓</option>
+            <option value="ratingDesc">Đánh giá cao</option>
+        </select>
+
+        <input type="number" id="minPrice" placeholder="Giá từ">
+        <input type="number" id="maxPrice" placeholder="Đến">
+
+        <button id="filterBtn">Lọc</button>
+    </div>
+
+    <div class="cart-icon" id="cartBtn">
+        🛒 <span id="cartCount">0</span>
+    </div>
+</header>
+
+<div id="productList" class="product-grid"></div>
+<div id="pagination" class="pagination"></div>
+
+<!-- Popup Chi Tiết -->
+<div id="productModal" class="modal">
+    <div class="modal-content">
+        <span class="closeBtn">&times;</span>
+        <img id="modalImg">
+        <h2 id="modalName"></h2>
+        <p id="modalDesc"></p>
+        <p><b>Giá:</b> <span id="modalPrice"></span> đ</p>
+        <p><b>Tồn kho:</b> <span id="modalStock"></span></p>
+        <button id="modalAddCart">Thêm vào giỏ</button>
+    </div>
+</div>
+
+<!-- Popup Giỏ Hàng -->
+<div id="cartModal" class="modal">
+    <div class="modal-content">
+        <span class="closeCart">&times;</span>
+        <h2>Giỏ Hàng</h2>
+        <div id="cartItems"></div>
+
+        <!-- Chọn đơn vị vận chuyển -->
+        <label>Đơn vị vận chuyển:</label>
+        <select id="shippingMethod">
+            <option>GHTK</option>
+            <option>GHN</option>
+            <option>ViettelPost</option>
+        </select>
+
+        <h3>Tổng: <span id="cartTotal">0</span> đ</h3>
+        <button id="checkoutBtn">Thanh toán</button>
+    </div>
+</div>
+
+<!-- Popup Thanh Toán -->
+<div id="checkoutModal" class="modal">
+    <div class="modal-content">
+        <span class="closeCheckout">&times;</span>
+        <h2>Thanh toán</h2>
+
+        <p id="checkoutSummary"></p>
+
+        <!-- Cổng thanh toán -->
+        <label>Chọn cổng thanh toán:</label>
+        <select id="paymentGateway">
+            <option value="momo">Momo</option>
+            <option value="vnpay">VNPay</option>
+            <option value="zalopay">ZaloPay</option>
+        </select>
+
+        <button id="confirmCheckout">Xác nhận thanh toán</button>
+    </div>
+</div>
+
+<!-- Popup Đăng nhập -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <span class="closeLogin">&times;</span>
+        <h2>Đăng nhập</h2>
+        <input type="text" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Mật khẩu">
+        <button id="doLogin">Đăng nhập</button>
+    </div>
+</div>
+
+<!-- Popup Đăng ký -->
+<div id="registerModal" class="modal">
+    <div class="modal-content">
+        <span class="closeRegister">&times;</span>
+        <h2>Đăng ký</h2>
+        <input type="text" id="regName" placeholder="Họ tên">
+        <input type="text" id="regEmail" placeholder="Email">
+        <input type="password" id="regPassword" placeholder="Mật khẩu">
+        <button id="doRegister">Tạo tài khoản</button>
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+<!-- Nút Zalo Chat -->
+<a href="https://zalo.me/0939167844" target="_blank" 
+   style="position: fixed; bottom: 20px; right: 20px; z-index: 9999;">
+    <img src="images/anh.jpg" 
+         alt="Chat Zalo" style="width:60px; height:60px; border-radius:50%;">
+</a>
+
+
+</body>
+</html>
